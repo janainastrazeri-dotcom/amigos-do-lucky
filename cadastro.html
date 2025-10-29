@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="css/variables.css">
+<link rel="stylesheet" href="css/layout.css">
+
+  <title>Cadastro de Voluntário - 🐾ONG Amigos do Lucky🐾</title>
+  <style>
+    :root {
+      --bg: #f6f7fb;
+      --card: #ffffff;
+      --accent: #2b8a8a;
+      --muted: #6b7280;
+      --radius: 12px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--bg);
+      color: #111827;
+    }
+    nav {
+      background: var(--accent);
+      padding: 12px 24px;
+      display: flex;
+      justify-content: center;
+      gap: 24px;
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    main {
+      max-width: 500px;
+      margin: 120px auto;
+      background: var(--card);
+      padding: 30px;
+      border-radius: var(--radius);
+      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.08);
+    }
+    h1 {
+      text-align: center;
+      color: var(--accent);
+      margin-bottom: 20px;
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    label {
+      font-weight: 600;
+    }
+    input, select {
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 1rem;
+    }
+    button {
+      background: var(--accent);
+      color: white;
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #236d6d;
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="index.html">Início</a>
+    <a href="projetos.html">Projetos</a>
+    <a href="cadastro.html">Cadastro</a>
+  </nav>
+
+  <main>
+    <h1>Cadastro de Voluntário</h1>
+    <form>
+      <label>Nome Completo</label>
+      <input type="text" name="nome" required>
+      <label>E-mail</label>
+      <input type="email" name="email" required>
+
+      <label>Endereço</label>
+      <input type="text" name="endereco" required>
+      <label>CEP<input type="text" name="cep" pattern="[0-9]{5}-?[0-9]{3}" placeholder="00000-000" required></label>
+
+      <label>Telefone</label>
+      <input type="tel" name="telefone" required>
+
+      <label>CPF</label>
+      <input type="text" name="cpf" required>
+
+      <label>Tipo de Ajuda</label>
+      <select name="ajuda" required>
+        <option value="">Selecione...</option>
+        <option>Resgate de Animais</option>
+        <option>Doação de recursos</option>
+        <option>Adoção de animais</option>
+        <option>Divulgação em redes sociais</option>
+      </select>
+
+      <button type="submit">Enviar Cadastro</button>
+    </form>
+  </main>
+</body>
+</html>

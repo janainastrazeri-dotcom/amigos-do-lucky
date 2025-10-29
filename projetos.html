@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="css/variables.css">
+<link rel="stylesheet" href="css/layout.css">
+
+  <title>Projetos Sociais - 🐾ONG Amigos do Lucky🐾</title>
+  <style>
+    :root {
+      --bg: #f6f7fb;
+      --card: #ffffff;
+      --accent: #2b8a8a;
+      --muted: #6b7280;
+      --radius: 12px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: Inter, system-ui, sans-serif;
+      background: var(--bg);
+      color: #111827;
+      margin: 0;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 32px;
+      padding: 20px;
+      background: var(--card);
+      box-shadow: 0 2px 8px rgba(15,23,42,0.08);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 24px;
+      margin-bottom: 12px;
+    }
+    nav a {
+      text-decoration: none;
+      color: var(--accent);
+      font-weight: 600;
+      transition: color 0.2s;
+    }
+    nav a:hover {
+      color: #236d6d;
+    }
+    header h1 {
+      font-size: 2rem;
+      margin-bottom: 6px;
+      color: var(--accent);
+    }
+    header p {
+      color: var(--muted);
+    }
+
+    main {
+      padding: 24px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    .card {
+      background: var(--card);
+      border-radius: var(--radius);
+      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.06);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+    .card-content {
+      padding: 18px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card-content h2 {
+      font-size: 1.2rem;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+    .card-content p {
+      color: var(--muted);
+      font-size: 0.95rem;
+      line-height: 1.5;
+    }
+    .actions {
+      margin-top: 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      background: var(--accent);
+      color: #fff;
+      padding: 10px 16px;
+      border-radius: 8px;
+      font-weight: 600;
+      transition: background 0.2s;
+    }
+    .btn:hover {
+      background: #236d6d;
+    }
+    .voluntario {
+      text-align: center;
+      margin-top: 48px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="projetos.html">Projetos</a>
+      <a href="cadastro.html">Cadastro</a>
+    </nav>
+    <h1>Projetos Sociais</h1>
+    <p>Conheça algumas das ações que fazem a diferença na vida dos nossos amigos de quatro patas.</p>
+  </header>
+
+  <main>
+    <section class="grid">
+      <article class="card">
+       <div>
+      <img src="imagens/Cachorro-36.jpg" alt="">
+            <h2>Campanha de Adoção Responsável</h2>
+            <p><strong>🐾Realizamos feiras e eventos para promover a adoção responsável de cães e gatos resgatados das ruas, garantindo novos lares cheios de amor e cuidado.🐾</strong></p>
+          </div>
+          <div class="actions">
+            <a href="#" class="btn">Saiba mais</a>
+            <a href="cadastro.html" class="btn">Quero ser voluntário</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+          <div>
+            <img src="imagens/cão.png" alt="">
+            <h2>Mutirão de Castração Solidária</h2>
+            <p><strong>Parceria com clínicas e veterinários voluntários para oferecer castrações a baixo custo, ajudando no controle populacional e na saúde animal.🐾</strong></p>
+          </div>
+          <div class="actions">
+            <a href="#" class="btn">Participar</a>
+            <a href="cadastro.html" class="btn">Quero ser voluntário</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+          <div>
+            <img src="imagens/resgate.ico" alt="">
+            <h2><strong>🐶Programa de Resgate e Reabilitação</h2>
+            <p>Equipe de voluntários atua no resgate de animais em situação de risco, garantindo atendimento veterinário, acolhimento e reabilitação até a adoção.🐶</strong></p>
+          </div>
+          <div class="actions">
+            <a href="#" class="btn">Saiba mais</a>
+            <a href="cadastro.html" class="btn">Quero ser voluntário</a>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <div class="voluntario">
+      <a href="cadastro.html" class="btn" style="font-size:1.1rem;padding:12px 20px;">💚 Quero ser voluntário</a>
+    </div>
+  </main>
+</body>
+</html>
